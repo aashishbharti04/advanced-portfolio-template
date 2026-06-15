@@ -9,6 +9,10 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
+![Advanced Portfolio Template preview](preview.svg)
+
+🔗 **[Live Demo](https://aashishbharti04.github.io/advanced-portfolio-template/)**
+
 ⭐ **Like it? Star it — and click "Use this template" to make it yours!**
 
 </div>
